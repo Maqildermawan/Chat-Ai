@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asisten AI</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="manifest" href="/static/manifest.json" crossorigin="use-credentials">
+<link rel="apple-touch-icon" href="/static/ikon192.png"></head><body>
+<aside><input id="nama" maxlength="30" placeholder="Nama bot"><input id="logo" maxlength="2" placeholder="Logo (emoji)"><button id="baru">+ Obrolan baru</button><input id="saring" type="search" placeholder="Cari obrolan"><div id="daftar"></div>
+<button id="bintang">⭐ Jawaban berbintang</button><select id="pustaka" aria-label="Pustaka prompt"></select><button id="simpanPrompt">+ Simpan teks ke pustaka</button><button id="hapusPrompt">Hapus prompt terpilih</button><button id="unduh">⬇ Unduh obrolan</button><button id="tema">◐ Ganti tema</button>
+<textarea id="pribadi" maxlength="1000" placeholder="Instruksi pribadi, mis. jawab santai"></textarea><div id="hitung"></div></aside>
+<main>
+<div id="bilah"><button id="menu" title="Riwayat">☰</button>
+<select id="mode" aria-label="Mode"><option value="umum">Umum</option><option value="guru">Guru</option><option value="penerjemah">Penerjemah</option><option value="coding">Asisten Coding</option><option value="kuis">Kuis</option></select>
+<label><input type="checkbox" id="cari"> Cari di internet</label>
+<label><input type="checkbox" id="baca"> Bacakan</label>
+<select id="model" aria-label="Pilih model">
+<option value="gemini-3.5-flash-lite">Gemini 3.5 Flash Lite (ringan)</option>
+<option value="gemini-3.1-flash-lite">Gemini 3.1 Flash Lite (cadangan)</option>
+<option value="gemini-3.8-flash">Gemini 3.8 Flash (lebih pintar)</option>
+</select></div>
+<div id="isiObrolan"></div>
+<div id="templat"></div>
+<div id="lampiran" hidden></div>
+<form id="form"><input type="file" id="berkas" multiple hidden><button type="button" id="klip" title="Lampirkan gambar atau PDF">📎</button><textarea id="isi" placeholder="Tanya apa saja" autofocus></textarea><button type="button" id="mik" title="Bicara">🎤</button><button id="kirim">Kirim</button></form>
+<small>AI bisa salah. Periksa informasi penting.</small>
+</main>
+<script src="/static/app.js"></script></body></html>
